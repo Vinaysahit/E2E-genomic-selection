@@ -1,0 +1,21 @@
+name: gspipeline
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - numpy
+  - pandas
+  - scikit-learn
+  - xgboost
+  - lightgbm
+  - matplotlib
+  - seaborn
+  - pyarrow  # optional for faster I/O
+  - rpy2  # optional for R interop (e.g., rrBLUP)
+  - jupyterlab
+  - notebook
+  - pip
+  - pip:
+      - flake8
+      - black
+      - pytest
